@@ -1,0 +1,1 @@
+Temporary file to reveal the About panel. It will be deleted after setting the repository About.
